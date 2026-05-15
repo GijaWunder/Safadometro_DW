@@ -31,7 +31,7 @@ function somaDigitos(int $numero)
 }
 
 function safadometro(int $dia, int $mes, int $ano){
-    global $anjo;
+    global $anjo; //nao é muito recomendado
     global $safadeza;
 
     $safadeza = somatorio($mes) + (somaDigitos($ano) * (50 - $dia)) / 10;
@@ -40,5 +40,36 @@ function safadometro(int $dia, int $mes, int $ano){
 
 safadometro($dia, $mes, $ano);
 
-    print("Não anjo: $safadeza%<br>");
-    print("Anjo: $anjo%");
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+    <style>
+
+        h2{
+            color: crimson;
+        }
+
+        a{
+            color: hotpink;
+        }
+
+    </style>
+
+<body>
+
+    <h2>
+        <?php print("Não anjo: $safadeza%<br>"); print("Anjo: $anjo%"); ?> 
+    
+    </h2>
+
+    <a href="index.html">Recalcular!</a>
+    
+</body>
+</html>
